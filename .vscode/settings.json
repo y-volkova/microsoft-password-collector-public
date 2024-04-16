@@ -1,0 +1,8 @@
+{
+    "appService.defaultWebAppToDeploy": "undefined/subscriptions/ea243ec8-9500-4c86-a982-9715c4b65568/resourceGroups/appsvc_linux_centralus/providers/Microsoft.Web/sites/password-collector-yuliya",
+    "appService.deploySubpath": ".",
+    "appService.zipIgnorePattern": [
+        "node_modules{,/**}",
+        ".vscode{,/**}"
+    ]
+}
